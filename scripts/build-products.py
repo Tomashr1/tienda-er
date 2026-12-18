@@ -15,6 +15,8 @@ Qué hace:
   * Conserva lo que ya editaste a mano en products.json (nombre, categoría, talla,
     estado, marca y fotos) para los productos que ya existían, buscándolos por
     código. Con --reset se ignora products.json y todo se regenera desde el Excel.
+  * Resta lo vendido que anotó el inventario (scripts/vendidos.json) y guarda las
+    unidades compradas en scripts/compras.json.
   * Busca fotos en img/ cuyo nombre empiece por el código del producto, por ejemplo
     img/196021773532.jpg, img/196021773532-2.jpg, img/196021773532-3.webp
 
@@ -35,6 +37,8 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "products.json"
+COMPRAS = ROOT / "scripts" / "compras.json"     # unidades compradas por producto
+VENDIDOS = ROOT / "scripts" / "vendidos.json"   # lo vendido, según el inventario
 IMG = ROOT / "img"
 SHEET = "Facturas"
 REDONDEO = 5000
@@ -215,6 +219,8 @@ def main():
 
     usados = {p["id"] for p in previos.values()}
     sig = max([int(i[1:]) for i in usados if re.fullmatch(r"p\d+", i)] or [0]) + 1
+    vendidos = json.loads(VENDIDOS.read_text(encoding="utf-8")) if VENDIDOS.exists() else {}
+    compras = {}
     productos, nuevos = [], 0
     for clave, r in leidos.items():
         prev = previos.get(r["codigo"] or clave)
@@ -229,7 +235,8 @@ def main():
                  "categoria": categoria(r["articulo"]), "talla": talla,
                  "estado": "Por llegar", "fotos": []}
         p["codigo"] = r["codigo"]
-        p["unidades"] = r["unidades"]
+        compras[p["id"]] = r["unidades"]
+        p["unidades"] = max(0, r["unidades"] - int(vendidos.get(p["id"], 0)))
         p["precio"] = r["precio"]
         if p.get("estado") not in ("Disponible", "Por llegar"):
             p["estado"] = "Por llegar"
@@ -240,6 +247,7 @@ def main():
 
     productos.sort(key=lambda p: int(p["id"][1:]) if re.fullmatch(r"p\d+", p["id"]) else 10**9)
     OUT.write_text(json.dumps(productos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    COMPRAS.write_text(json.dumps(compras, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
     visibles = sum(1 for p in productos if p["unidades"] > 0)
     con_foto = sum(1 for p in productos if p["fotos"])

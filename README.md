@@ -144,6 +144,25 @@ Para actualizarla, sube los archivos que cambiaste (`products.json` y las fotos 
 
 ---
 
+## 8. Sincronización con el Inventario (todas las noches)
+
+Las ventas, lo recibido y las fotos se manejan en el artefacto **"Inventario de ropa"** de Claude. Una tarea programada de Claude lo lee cada noche y actualiza la tienda:
+
+- **Unidades:** pone las compradas menos las vendidas. Lo agotado deja de mostrarse.
+- **Estado:** pone "Disponible" si hay unidades en mano sin vender y "Por llegar" si no.
+- **Datos:** copia el nombre, la talla y la categoría corregidos.
+- **Fotos:** copia las fotos subidas al inventario a `img/inv-…jpg`. La portada va primero. Si borras una foto en el inventario, también sale de la tienda.
+
+Nunca copia costos, ganancias, clientes, cuotas ni notas.
+
+Archivos que usa:
+
+- `scripts/sync-inventario.py`: hace la sincronización.
+- `scripts/compras.json`: unidades compradas por producto. Lo escribe `build-products.py`.
+- `scripts/vendidos.json`: ventas según el inventario. `build-products.py` las respeta al volver a leer el Excel.
+
+---
+
 ## 7. Cambios rápidos
 
 | Qué quieres cambiar | Dónde |
