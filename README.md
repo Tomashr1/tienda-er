@@ -144,7 +144,7 @@ Para actualizarla, sube los archivos que cambiaste (`products.json` y las fotos 
 
 ---
 
-## 8. Sincronización con el Inventario (todas las noches)
+## 7. Sincronización con el Inventario (todas las noches)
 
 Las ventas, lo recibido y las fotos se manejan en el artefacto **"Inventario de ropa"** de Claude. Una tarea programada de Claude lo lee cada noche y actualiza la tienda:
 
@@ -163,7 +163,7 @@ Archivos que usa:
 
 ---
 
-## 7. Cambios rápidos
+## 8. Cambios rápidos
 
 | Qué quieres cambiar | Dónde |
 |---|---|
