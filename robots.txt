@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tomashr1.github.io/tienda-er/sitemap.xml
