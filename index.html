@@ -45,10 +45,16 @@
       </svg>
       <span class="logo-txt">E/R<small>Ropa y accesorios de marca</small></span>
     </a>
+    <div class="top-r">
+    <button class="cart-top" type="button" id="cartBtn" aria-label="Abrir carrito" aria-controls="cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>
+      <span class="cart-n" id="cartN" hidden>0</span>
+    </button>
     <a class="wa-top" href="https://wa.me/573014316392" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3Z"/></svg>
       <span>Pedidos por WhatsApp</span>
     </a>
+    </div>
   </div>
 </header>
 
@@ -155,6 +161,17 @@
 <div class="ov" id="ov" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="modal"></div>
 </div>
+
+<div class="cart-ov" id="cartOv" hidden></div>
+<aside class="cart" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartT" hidden>
+  <div class="cart-h">
+    <h2 id="cartT">Tu carrito</h2>
+    <button class="x" type="button" data-cart-close aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-f" id="cartF"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <noscript><p class="noscript">Activa JavaScript para ver el catálogo o escríbenos por WhatsApp al +57 301 431 6392.</p></noscript>
 <script src="app.js" defer></script>

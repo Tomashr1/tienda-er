@@ -163,12 +163,19 @@ Archivos que usa:
 
 ---
 
-## 8. Cambios rápidos
+## 8. Carrito de compras
+
+Cada producto tiene un botón **Añadir**. El carrito (ícono junto a "Pedidos por WhatsApp") muestra los productos, la cantidad (hasta las unidades disponibles) y el total. **Comprar todo por WhatsApp** abre un solo mensaje con la lista, las referencias y el total.
+
+El carrito se guarda en el navegador del cliente: no hay pagos en línea ni datos guardados en un servidor. Si un producto se vende mientras está en un carrito, sale solo la próxima vez que el cliente abra la tienda.
+
+## 9. Cambios rápidos
 
 | Qué quieres cambiar | Dónde |
 |---|---|
 | Número de WhatsApp | `app.js` (`const WHATSAPP`) y los enlaces `wa.me` de `index.html` |
 | Mensaje de "Lo quiero" | `app.js`, función `waLink` |
+| Mensaje del carrito | `app.js`, función `waCarrito` |
 | Rangos de precio | `app.js`, `RANGOS` |
 | Orden de las categorías | `app.js`, `CATEGORIAS` (y en `scripts/build-products.py` las palabras clave de cada una) |
 | Colores | `styles.css`, al inicio (`:root`) |
