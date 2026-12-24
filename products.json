@@ -50,7 +50,7 @@
  {
   "id": "p005",
   "marca": "Kate Spade",
-  "nombre": "Bolso bandolera Ivy (K0455 Z1P)",
+  "nombre": "Bolso bandolera Kate Spade Ivy gris claro (K0455)",
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "196021802515",
@@ -62,7 +62,7 @@
  {
   "id": "p006",
   "marca": "Kate Spade",
-  "nombre": "Bolso bandolera Ivy negro (K0455 BLK)",
+  "nombre": "Bolso bandolera Kate Spade Ivy negro (K0455)",
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "196021750397",
@@ -74,7 +74,7 @@
  {
   "id": "p007",
   "marca": "Kate Spade",
-  "nombre": "Bolso bandolera Ivy (K0455 UVD)",
+  "nombre": "Bolso bandolera Kate Spade Ivy café oscuro Hot Fudge (K0455)",
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "196021777165",
@@ -98,26 +98,32 @@
  {
   "id": "p009",
   "marca": "Tory Burch",
-  "nombre": "Swingpack Tiramisu",
+  "nombre": "Bolso bandolera Tory Burch Swingpack café claro (Tiramisu)",
   "categoria": "Bolsos",
   "talla": "Única",
   "codigo": "197865940302",
   "unidades": 1,
   "precio": 825000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p009-c8e14cb9e7.jpg",
+   "img/inv-p009-bdbec50ee6.jpg"
+  ]
  },
  {
   "id": "p010",
   "marca": "Tory Burch",
-  "nombre": "Swingpack Cocoa",
+  "nombre": "Bolso bandolera Tory Burch Swingpack café oscuro (Cocoa)",
   "categoria": "Bolsos",
   "talla": "Única",
   "codigo": "197865938798",
   "unidades": 1,
   "precio": 825000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p010-6250d1685c.jpg",
+   "img/inv-p010-09ec326ea8.jpg"
+  ]
  },
  {
   "id": "p011",
@@ -134,26 +140,31 @@
  {
   "id": "p012",
   "marca": "Tory Burch",
-  "nombre": "Swingpack negro (BLACK)",
+  "nombre": "Bolso bandolera Tory Burch Swingpack negro",
   "categoria": "Bolsos",
   "talla": "Única",
   "codigo": "197865938767",
   "unidades": 1,
   "precio": 825000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p012-5693c74a1f.jpg",
+   "img/inv-p012-b8f307b637.jpg"
+  ]
  },
  {
   "id": "p013",
   "marca": "Tory Burch",
-  "nombre": "Small Tote Toasted",
+  "nombre": "Bolso tote pequeño Tory Burch café claro (Toasted)",
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "197865867678",
   "unidades": 1,
   "precio": 1280000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p013-b0d9f7f190.jpg"
+  ]
  },
  {
   "id": "p014",
@@ -170,38 +181,48 @@
  {
   "id": "p015",
   "marca": "Gucci",
-  "nombre": "Gucci 56mm Round Sunglasses",
+  "nombre": "Gafas Gucci redondas café, 56 mm, con estuche",
   "categoria": "Gafas",
   "talla": "",
   "codigo": "196629673357",
   "unidades": 1,
   "precio": 1140000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p015-45bafb9561.jpg",
+   "img/inv-p015-2ebe4554da.jpg"
+  ]
  },
  {
   "id": "p016",
   "marca": "Tory Burch",
-  "nombre": "Tory Burch 56mm Butterfly (gafas)",
+  "nombre": "Gafas Tory Burch negras con borde blanco, 56 mm, con estuche",
   "categoria": "Gafas",
   "talla": "",
   "codigo": "725125396813",
   "unidades": 1,
   "precio": 775000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p016-d91ba3e8ba.jpg",
+   "img/inv-p016-08cb28d9e7.jpg",
+   "img/inv-p016-f3b2cc15f4.jpg"
+  ]
  },
  {
   "id": "p017",
   "marca": "Marc Jacobs",
-  "nombre": "Marc Jacobs 47mm Round (gafas)",
+  "nombre": "Gafas Marc Jacobs ovaladas vinotinto, 47 mm, con estuche",
   "categoria": "Gafas",
   "talla": "",
   "codigo": "197737127787",
   "unidades": 1,
   "precio": 600000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p017-b59f02d7af.jpg",
+   "img/inv-p017-eb18f38a2d.jpg"
+  ]
  },
  {
   "id": "p018",
@@ -254,8 +275,8 @@
  {
   "id": "p022",
   "marca": "Otras marcas",
-  "nombre": "Spg blk",
-  "categoria": "Otros",
+  "nombre": "Vestido Derek Heart negro tipo cuero",
+  "categoria": "Vestidos",
   "talla": "",
   "codigo": "400310862129",
   "unidades": 1,
@@ -278,9 +299,9 @@
  {
   "id": "p024",
   "marca": "Tommy Hilfiger",
-  "nombre": "Tommy Hilfiger 4pk crew wht (medias)",
-  "categoria": "Medias y ropa interior",
-  "talla": "",
+  "nombre": "Paquete de 4 camisetas Tommy Hilfiger (blanca, gris y 2 negras), cuello redondo",
+  "categoria": "Camisetas",
+  "talla": "M",
   "codigo": "400302672330",
   "unidades": 1,
   "precio": 175000,
@@ -314,9 +335,9 @@
  {
   "id": "p027",
   "marca": "Otras marcas",
-  "nombre": "31/17 potass dark",
-  "categoria": "Camisetas",
-  "talla": "",
+  "nombre": "Jean recto 9th & Main azul oscuro con brillantes mujer",
+  "categoria": "Jeans y pantalones",
+  "talla": "8",
   "codigo": "400311121805",
   "unidades": 1,
   "precio": 165000,
@@ -354,7 +375,7 @@
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "400303187628",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 345000,
   "estado": "Por llegar",
   "fotos": []
@@ -362,8 +383,8 @@
  {
   "id": "p031",
   "marca": "Michael Kors",
-  "nombre": "Michael Kors DEEP RED JOA",
-  "categoria": "Otros",
+  "nombre": "Bolso de hombro Michael Kors Joan mediano rojo",
+  "categoria": "Bolsos",
   "talla": "",
   "codigo": "400304280311",
   "unidades": 1,
@@ -410,7 +431,7 @@
  {
   "id": "p035",
   "marca": "Otras marcas",
-  "nombre": "Black fsu clog w/",
+  "nombre": "Zuecos Michael Kors negros tipo gamuza mujer",
   "categoria": "Zapatos",
   "talla": "",
   "codigo": "…372 (incompleto)",
@@ -446,11 +467,11 @@
  {
   "id": "p038",
   "marca": "Tommy Hilfiger",
-  "nombre": "Camiseta blanca TH W",
+  "nombre": "Camiseta Tommy Hilfiger blanca mujer, cuello en V con rayas",
   "categoria": "Camisetas",
-  "talla": "",
+  "talla": "M",
   "codigo": "400292940761",
-  "unidades": 3,
+  "unidades": 2,
   "precio": 115000,
   "estado": "Por llegar",
   "fotos": []
@@ -506,21 +527,23 @@
  {
   "id": "p043",
   "marca": "Lacoste",
-  "nombre": "LAC 42MM 1212 RED (reloj)",
+  "nombre": "Reloj Lacoste 12.12 rojo, 42 mm",
   "categoria": "Relojes",
   "talla": "",
   "codigo": "400310498458",
   "unidades": 2,
   "precio": 515000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p043-962cb37426.jpg"
+  ]
  },
  {
   "id": "p044",
   "marca": "Otras marcas",
-  "nombre": "MNS FURNISHGS (ropa hombre)",
+  "nombre": "Paquete de 3 camisetas Polo Ralph Lauren Slim Fit, cuello en V",
   "categoria": "Camisetas",
-  "talla": "",
+  "talla": "L",
   "codigo": "196062733441",
   "unidades": 1,
   "precio": 285000,
@@ -530,9 +553,9 @@
  {
   "id": "p045",
   "marca": "Otras marcas",
-  "nombre": "MNS FURNISHGS (ropa hombre)",
+  "nombre": "Paquete de 3 camisetas Polo Ralph Lauren, cuello redondo",
   "categoria": "Camisetas",
-  "talla": "",
+  "talla": "XL",
   "codigo": "196062730617",
   "unidades": 1,
   "precio": 285000,
@@ -542,9 +565,9 @@
  {
   "id": "p046",
   "marca": "Otras marcas",
-  "nombre": "MNS FURNISHGS (ropa hombre)",
+  "nombre": "Paquete de 3 camisetas Polo Ralph Lauren Slim Fit, cuello redondo",
   "categoria": "Camisetas",
-  "talla": "",
+  "talla": "L",
   "codigo": "196062733199",
   "unidades": 1,
   "precio": 285000,
@@ -554,9 +577,9 @@
  {
   "id": "p047",
   "marca": "Otras marcas",
-  "nombre": "MNS FURNISHGS (ropa hombre)",
-  "categoria": "Camisetas",
-  "talla": "",
+  "nombre": "Paquete de 3 bóxers Calvin Klein hombre",
+  "categoria": "Medias y ropa interior",
+  "talla": "L",
   "codigo": "196807586301",
   "unidades": 2,
   "precio": 210000,
@@ -741,7 +764,11 @@
   "unidades": 1,
   "precio": 430000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p063-4d011dcf75.jpg",
+   "img/inv-p063-5919a7c160.jpg",
+   "img/inv-p063-948ea17c9a.jpg"
+  ]
  },
  {
   "id": "p064",
@@ -798,7 +825,7 @@
   "categoria": "Polos y camisas",
   "talla": "M (15-15.5 / 34-35)",
   "codigo": "MB96386343",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -890,9 +917,9 @@
  {
   "id": "p076",
   "marca": "Otras marcas",
-  "nombre": "M trad btr ul pull flc",
+  "nombre": "Buzo Nautica verde oscuro",
   "categoria": "Buzos y sacos",
-  "talla": "",
+  "talla": "M",
   "codigo": "MB78945401",
   "unidades": 1,
   "precio": 175000,
@@ -974,9 +1001,9 @@
  {
   "id": "p083",
   "marca": "Otras marcas",
-  "nombre": "LOW PRO T TOE GM BTM SNK (tenis)",
+  "nombre": "Tenis Calvin Klein Kellion verde oscuro hombre",
   "categoria": "Zapatos",
-  "talla": "",
+  "talla": "9 US",
   "codigo": "AB52055540",
   "unidades": 1,
   "precio": 345000,
@@ -1425,7 +1452,11 @@
   "unidades": 1,
   "precio": 390000,
   "estado": "Por llegar",
-  "fotos": []
+  "fotos": [
+   "img/inv-p120-f3f6e4a74b.jpg",
+   "img/inv-p120-4113849e65.jpg",
+   "img/inv-p120-e760dc63d4.jpg"
+  ]
  },
  {
   "id": "p121",
@@ -1586,9 +1617,9 @@
  {
   "id": "p134",
   "marca": "True Religion",
-  "nombre": "Wc msy btr lvi b alt dnm",
+  "nombre": "Jean Levi's '94 Baggy Wide Leg azul mujer",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "26 x 31",
   "codigo": "SB85735659",
   "unidades": 1,
   "precio": 190000,
@@ -1622,9 +1653,9 @@
  {
   "id": "p137",
   "marca": "True Religion",
-  "nombre": "Msy btr col ndnm pnt",
+  "nombre": "Pantalón deportivo Tommy Hilfiger negro mujer",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "S",
   "codigo": "SB35920919",
   "unidades": 1,
   "precio": 115000,
@@ -1730,11 +1761,11 @@
  {
   "id": "p146",
   "marca": "True Religion",
-  "nombre": "Wc msy btr lvi b alt dnm",
+  "nombre": "Jean Levi Strauss Signature Mid Rise Bootcut negro mujer",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "6 S (corto)",
   "codigo": "SB46245463",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 120000,
   "estado": "Por llegar",
   "fotos": []
@@ -1814,9 +1845,9 @@
  {
   "id": "p153",
   "marca": "Otras marcas",
-  "nombre": "MNS FURNISHGS (ropa hombre)",
-  "categoria": "Camisetas",
-  "talla": "",
+  "nombre": "Gorra Nike verde oscuro",
+  "categoria": "Otros",
+  "talla": "L/XL",
   "codigo": "704348381141",
   "unidades": 1,
   "precio": 235000,

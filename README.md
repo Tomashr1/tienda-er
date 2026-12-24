@@ -50,7 +50,7 @@ Qué hace el script:
 - **Conserva tus cambios hechos a mano:** si en `products.json` corregiste el nombre, la categoría, la talla, la marca, el estado o las fotos de un producto, eso se mantiene la próxima vez (se busca por código). Solo cambian las unidades y el precio.
 - Si quieres empezar de cero, agrega `--reset`.
 
-Los productos con 0 unidades se quedan en `products.json`, pero no se muestran en la tienda.
+Los productos con 0 unidades o sin fotos se quedan en `products.json`, pero no se muestran en la tienda. Apenas un producto tiene su primera foto (subida al Inventario o puesta en `img/`), aparece solo. Para volver a mostrar también los que no tienen foto, en `app.js` quita `&& p.fotos.length > 0` del filtro de carga.
 
 ### Editar un producto a mano
 

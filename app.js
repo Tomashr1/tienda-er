@@ -423,8 +423,9 @@
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       productos = data
-        .filter((p) => Number(p.unidades) > 0)
-        .map((p) => ({ ...p, fotos: Array.isArray(p.fotos) ? p.fotos.filter(Boolean) : [], talla: p.talla || "" }));
+        .map((p) => ({ ...p, fotos: Array.isArray(p.fotos) ? p.fotos.filter(Boolean) : [], talla: p.talla || "" }))
+        // solo se muestran los productos con unidades y con al menos una foto
+        .filter((p) => Number(p.unidades) > 0 && p.fotos.length > 0);
       let quitados = 0;
       for (const [id, n] of Object.entries(carrito)) {
         const p = productos.find((x) => x.id === id);
