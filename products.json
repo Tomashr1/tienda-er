@@ -54,7 +54,7 @@
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "196021802515",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 575000,
   "estado": "Por llegar",
   "fotos": []
@@ -66,7 +66,7 @@
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "196021750397",
-  "unidades": 2,
+  "unidades": 1,
   "precio": 575000,
   "estado": "Por llegar",
   "fotos": []
@@ -144,7 +144,7 @@
   "categoria": "Bolsos",
   "talla": "Única",
   "codigo": "197865938767",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 825000,
   "estado": "Por llegar",
   "fotos": [
@@ -159,7 +159,7 @@
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "197865867678",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 1280000,
   "estado": "Por llegar",
   "fotos": [
@@ -291,7 +291,7 @@
   "categoria": "Polos y camisas",
   "talla": "M",
   "codigo": "400304523357",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 200000,
   "estado": "Por llegar",
   "fotos": []
@@ -749,7 +749,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "XL",
   "codigo": "CB20653592",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 275000,
   "estado": "Por llegar",
   "fotos": []
@@ -1449,7 +1449,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "CB20003058",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 390000,
   "estado": "Por llegar",
   "fotos": [
@@ -1545,11 +1545,11 @@
  {
   "id": "p128",
   "marca": "True Religion",
-  "nombre": "BECCA BIG T NF MR BOOT:RINSE (jean)",
+  "nombre": "Jean True Religion Becca Big T Bootcut, Dark Oak Wash",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "30",
   "codigo": "SB85708343",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 345000,
   "estado": "Por llegar",
   "fotos": []
@@ -1631,9 +1631,9 @@
   "marca": "True Religion",
   "nombre": "Falda Luna negra con líneas de cristales",
   "categoria": "Vestidos",
-  "talla": "",
+  "talla": "M",
   "codigo": "SB27565874",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 150000,
   "estado": "Por llegar",
   "fotos": []
@@ -1681,7 +1681,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "OB14564202",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -1689,11 +1689,11 @@
  {
   "id": "p140",
   "marca": "Otras marcas",
-  "nombre": "Chaqueta impermeable beige mujer",
+  "nombre": "Gabán impermeable Tommy Hilfiger beige mujer",
   "categoria": "Chaquetas y abrigos",
   "talla": "S",
   "codigo": "CB20902094",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 215000,
   "estado": "Por llegar",
   "fotos": []
@@ -1729,7 +1729,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "OB14320268",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 195000,
   "estado": "Por llegar",
   "fotos": []
