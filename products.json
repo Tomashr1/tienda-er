@@ -315,7 +315,7 @@
   "categoria": "Vestidos",
   "talla": "M",
   "codigo": "400300804139",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 130000,
   "estado": "Por llegar",
   "fotos": []
@@ -399,7 +399,7 @@
   "categoria": "Bolsos",
   "talla": "",
   "codigo": "400306132717",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 190000,
   "estado": "Por llegar",
   "fotos": []
@@ -459,7 +459,7 @@
   "categoria": "Camisetas",
   "talla": "L",
   "codigo": "400306930016",
-  "unidades": 2,
+  "unidades": 1,
   "precio": 120000,
   "estado": "Por llegar",
   "fotos": []
@@ -515,11 +515,11 @@
  {
   "id": "p042",
   "marca": "Tommy Hilfiger",
-  "nombre": "Tommy Hilfiger Optic White OP",
+  "nombre": "Camiseta Tommy Hilfiger blanca mujer",
   "categoria": "Camisetas",
-  "talla": "",
+  "talla": "M",
   "codigo": "400306966121",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 130000,
   "estado": "Por llegar",
   "fotos": []
@@ -601,9 +601,9 @@
  {
   "id": "p049",
   "marca": "Hugo Boss",
-  "nombre": "Camiseta Boss azul oscuro",
-  "categoria": "Otros",
-  "talla": "",
+  "nombre": "Polo Hugo Boss Piro azul",
+  "categoria": "Polos y camisas",
+  "talla": "L",
   "codigo": "604552486925",
   "unidades": 1,
   "precio": 475000,
@@ -801,7 +801,7 @@
   "categoria": "Buzos y sacos",
   "talla": "L",
   "codigo": "MB99788087",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 260000,
   "estado": "Por llegar",
   "fotos": []
@@ -849,7 +849,7 @@
   "categoria": "Polos y camisas",
   "talla": "L (16-16.5 / 32-33)",
   "codigo": "MB96386288",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -909,7 +909,7 @@
   "categoria": "Buzos y sacos",
   "talla": "M",
   "codigo": "MB52658060",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 130000,
   "estado": "Por llegar",
   "fotos": []
@@ -929,11 +929,11 @@
  {
   "id": "p077",
   "marca": "Otras marcas",
-  "nombre": "Chaqueta acolchada con capota azul rey",
+  "nombre": "Chaqueta acolchada Tommy Hilfiger TH Flex azul rey con capota hombre",
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "OB14543799",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 430000,
   "estado": "Por llegar",
   "fotos": []
@@ -945,7 +945,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "M",
   "codigo": "SB95944896",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 150000,
   "estado": "Por llegar",
   "fotos": []
@@ -993,7 +993,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "CB20603814",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 620000,
   "estado": "Por llegar",
   "fotos": []
@@ -1053,7 +1053,7 @@
   "categoria": "Polos y camisas",
   "talla": "L",
   "codigo": "MB99787363",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 215000,
   "estado": "Por llegar",
   "fotos": []
@@ -1449,7 +1449,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "L",
   "codigo": "CB20003058",
-  "unidades": 0,
+  "unidades": 1,
   "precio": 390000,
   "estado": "Por llegar",
   "fotos": [
@@ -1521,11 +1521,11 @@
  {
   "id": "p126",
   "marca": "True Religion",
-  "nombre": "TR JEAN HILO CAFE 29",
+  "nombre": "Jean True Religion Becca Big T Bootcut Medium Blue Comet",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "29",
   "codigo": "SB88234380",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 345000,
   "estado": "Por llegar",
   "fotos": []
@@ -1593,11 +1593,11 @@
  {
   "id": "p132",
   "marca": "True Religion",
-  "nombre": "Jean TR Flare 30",
+  "nombre": "Jean True Religion Joey Big T Flare",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "30",
   "codigo": "SB91796501",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 345000,
   "estado": "Por llegar",
   "fotos": []
@@ -1641,11 +1641,11 @@
  {
   "id": "p136",
   "marca": "True Religion",
-  "nombre": "26 pintuck pu culotte:black",
+  "nombre": "Pantalón culotte negro Express",
   "categoria": "Jeans y pantalones",
-  "talla": "",
+  "talla": "14P",
   "codigo": "SB30915987",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -1653,11 +1653,11 @@
  {
   "id": "p137",
   "marca": "True Religion",
-  "nombre": "Pantalón deportivo Tommy Hilfiger negro mujer",
+  "nombre": "Leggings Tommy Hilfiger negro mujer",
   "categoria": "Jeans y pantalones",
   "talla": "S",
   "codigo": "SB35920919",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 115000,
   "estado": "Por llegar",
   "fotos": []
@@ -1741,7 +1741,7 @@
   "categoria": "Chaquetas y abrigos",
   "talla": "M",
   "codigo": "OB14577752",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 430000,
   "estado": "Por llegar",
   "fotos": []
