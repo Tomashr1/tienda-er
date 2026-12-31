@@ -303,7 +303,7 @@
   "categoria": "Camisetas",
   "talla": "M",
   "codigo": "400302672330",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -653,7 +653,7 @@
   "categoria": "Polos y camisas",
   "talla": "XL",
   "codigo": "627919763927",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 475000,
   "estado": "Por llegar",
   "fotos": []
@@ -701,7 +701,7 @@
   "categoria": "Camisetas",
   "talla": "",
   "codigo": "704348381110",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 235000,
   "estado": "Por llegar",
   "fotos": []
@@ -1005,7 +1005,7 @@
   "categoria": "Zapatos",
   "talla": "9 US",
   "codigo": "AB52055540",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 345000,
   "estado": "Por llegar",
   "fotos": []
