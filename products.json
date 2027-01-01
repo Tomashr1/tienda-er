@@ -471,7 +471,7 @@
   "categoria": "Camisetas",
   "talla": "M",
   "codigo": "400292940761",
-  "unidades": 2,
+  "unidades": 1,
   "precio": 115000,
   "estado": "Por llegar",
   "fotos": []
@@ -557,7 +557,7 @@
   "categoria": "Camisetas",
   "talla": "XL",
   "codigo": "196062730617",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 285000,
   "estado": "Por llegar",
   "fotos": []
@@ -1077,7 +1077,7 @@
   "categoria": "Camisetas",
   "talla": "L",
   "codigo": "MB44983219",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 130000,
   "estado": "Por llegar",
   "fotos": []
@@ -1101,7 +1101,7 @@
   "categoria": "Polos y camisas",
   "talla": "XL",
   "codigo": "MB99886361",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 175000,
   "estado": "Por llegar",
   "fotos": []
@@ -1125,7 +1125,7 @@
   "categoria": "Polos y camisas",
   "talla": "XL",
   "codigo": "MB95278397",
-  "unidades": 1,
+  "unidades": 0,
   "precio": 215000,
   "estado": "Por llegar",
   "fotos": []
